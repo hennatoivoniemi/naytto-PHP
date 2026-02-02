@@ -1,0 +1,19 @@
+.intro-text {
+  max-width: 800px;
+  margin: 2rem auto 4rem auto;
+  text-align: center;
+  font-style: italic;
+  line-height: 1.7;
+  font-size: 1.1rem;
+  color: #333;
+  padding: 0 1rem;
+
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 1.2s ease-out, transform 1.2s ease-out;
+}
+
+.intro-text.visible {
+  opacity: 1;
+  transform: translateY(0);
+}

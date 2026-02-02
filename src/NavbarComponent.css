@@ -1,0 +1,21 @@
+/* Navbarin sijainti ja värit */
+#navbar{
+    position: sticky;
+    color: #4b6240;
+    background-color: #ffffff;
+    letter-spacing: 4px;
+    top: 0;
+    z-index: 100;
+}
+/* Navbarin linkkien tyylit */
+.navLink {
+    white-space: nowrap;
+    cursor: pointer;
+}
+.navLink:hover{
+    background-color: #d3d3d3;
+    border-radius: 2px;
+}
+.navLinkLogo {
+    cursor: pointer;
+}
